@@ -40,18 +40,18 @@ Management SDKs:
 * To help you build with your LLM framework we have built these SDKs:  
     
   \[\!WARNING\] These are currently under development and are not intended to be used in production, and therefore has no official support:  
-  * [Auth0 AI for Javascript](https://github.com/auth0-lab/auth0-ai-js)  
-    * [auth0/ai](https://github.com/auth0-lab/auth0-ai-js/tree/main/packages/ai): Base abstractions for authentication and authorization in AI applications.  
-    * [auth0/ai-vercel](https://github.com/auth0-lab/auth0-ai-js/tree/main/packages/ai-vercel): Integration with [Vercel AI](https://sdk.vercel.ai/) framework.
+  * [Auth0 AI for Javascript](https://github.com/auth0/auth0-ai-js)  
+    * [auth0/ai](https://github.com/auth0/auth0-ai-js/tree/main/packages/ai): Base abstractions for authentication and authorization in AI applications.  
+    * [auth0/ai-vercel](https://github.com/auth0/auth0-ai-js/tree/main/packages/ai-vercel): Integration with [Vercel AI](https://sdk.vercel.ai/) framework.
 
   RAG specific SDKs
 
-    * [auth0/ai-genkit](https://github.com/auth0-lab/auth0-ai-js/tree/main/packages/ai-genkit): Integration with [Genkit](https://firebase.google.com/docs/genkit) framework  
-    * [auth0/ai-llamaindex](https://github.com/auth0-lab/auth0-ai-js/tree/main/packages/ai-llamaindex): Integration with [LlamaIndex.TS](https://ts.llamaindex.ai/) framework  
-    * [auth0/ai-langchain](https://github.com/auth0-lab/auth0-ai-js/tree/main/packages/ai-langchain): Integration with [LangchainJS](https://js.langchain.com/docs/introduction/) framework.  
-  * [Auth0 AI for Python](https://github.com/auth0-lab/auth0-ai-python)  
-    * [llama-index-auth0-ai](https://github.com/auth0-lab/auth0-ai-python/blob/main/packages/llama-index-auth0-ai): Integration with [LlamaIndex](https://docs.llamaindex.ai/en/stable/) framework.  
-    * [langchain-auth0-ai](https://github.com/auth0-lab/auth0-ai-python/blob/main/packages/langchain-auth0-ai): Integration with [LangChain](https://python.langchain.com/docs/tutorials/) framework.
+    * [auth0/ai-genkit](https://github.com/auth0/auth0-ai-js/tree/main/packages/ai-genkit): Integration with [Genkit](https://firebase.google.com/docs/genkit) framework  
+    * [auth0/ai-llamaindex](https://github.com/auth0/auth0-ai-js/tree/main/packages/ai-llamaindex): Integration with [LlamaIndex.TS](https://ts.llamaindex.ai/) framework  
+    * [auth0/ai-langchain](https://github.com/auth0/auth0-ai-js/tree/main/packages/ai-langchain): Integration with [LangchainJS](https://js.langchain.com/docs/introduction/) framework.  
+  * [Auth0 AI for Python](https://github.com/auth0/auth0-ai-python)  
+    * [llama-index-auth0-ai](https://github.com/auth0/auth0-ai-python/tree/main/packages/auth0-ai-llamaindex): Integration with [LlamaIndex](https://docs.llamaindex.ai/en/stable/) framework.  
+    * [langchain-auth0-ai](https://github.com/auth0/auth0-ai-python/tree/main/packages/auth0-ai-langchain): Integration with [LangChain](https://python.langchain.com/docs/tutorials/) framework.
 
 ## Contribute
 
